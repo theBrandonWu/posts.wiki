@@ -2,3 +2,9 @@
 
 ***
 
+[![Networking Tips for People Who Are Not Natural Networkers](https://github.com/theBrandonWu/posts/raw/master/images/networking-tips-for-people-who-dont-network.jpg) Networking Tips for People Who Are Not Natural Networkers
+](https://github.com/theBrandonWu/posts/wiki/Networking-Tips-for-People-Who-Are-Not-Natural-Networkers)
+
+***
+
+[![What is CRM](https://github.com/theBrandonWu/posts/blob/master/images/what-is-crm-a-short-overview-in-plain-english.jpg) What is CRM — a Short Overview in Plain English](https://github.com/theBrandonWu/posts/wiki/What-is-CRM-%E2%80%94-a-Short-Overview-in-Plain-English)
