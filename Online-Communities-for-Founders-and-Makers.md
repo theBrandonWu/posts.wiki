@@ -1,4 +1,4 @@
-![Online Communities for Founders and Makers](https://github.com/theBrandonWu/posts/blob/master/images/online-communities-for-founders-and-makers.jpg)
+![Online Communities for Founders and Makers](https://github.com/theBrandonWu/posts/blob/master/uploads/online-communities-for-founders-and-makers.jpg)
 
 (originally posted on [Markd](https://markd.co/)'s [blog](https://blog.markd.co/2019/02/08/online-communities-for-founders-and-makers.html) - keep track of people from around the web with one click)
 
