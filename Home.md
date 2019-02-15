@@ -1,3 +1,7 @@
+[![Why do Startups Need CRM?](https://github.com/theBrandonWu/posts/blob/master/uploads/why-do-startups-need-crm.jpg) Why do Startups Need CRM?](https://github.com/theBrandonWu/posts/wiki/Why-do-startups-need-CRM%3F)
+
+***
+
 [![Online Communities for Founders and Makers](https://github.com/theBrandonWu/posts/blob/master/uploads/online-communities-for-founders-and-makers.jpg) Online Communities for Founders and Makers](https://github.com/theBrandonWu/posts/wiki/Online-Communities-for-Founders-and-Makers)
 
 ***
