@@ -1,4 +1,4 @@
-![What is CRM](https://github.com/theBrandonWu/posts/blob/master/images/what-is-crm-a-short-overview-in-plain-english.jpg)
+![What is CRM](https://github.com/theBrandonWu/posts/blob/master/uploads/what-is-crm-a-short-overview-in-plain-english.jpg)
 (originally posted on [Markd](https://markd.co/)'s [blog](https://blog.markd.co/2019/01/25/what-is-crm-a-short-overview-in-plain-english.html) - keep track of people from around the web with one click)
 
 For the majority of my professional life, I had not used a CRM system. I didn’t think I needed it. I didn’t have a sales position, and the term CRM (Customer Relationship Management) just confused me. I vaguely knew what it was, but never fully understood how it could help me on my professional journey. 
